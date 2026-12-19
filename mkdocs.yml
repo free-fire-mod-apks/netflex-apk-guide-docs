@@ -1,0 +1,5 @@
+site_name: Netflix on Chromebook and Linux
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
